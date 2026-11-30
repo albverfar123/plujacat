@@ -1,0 +1,9 @@
+RESUM SETMANAL: 2026-11-23 a 2026-11-29
+--------------------------------------------------
+20261123: PLUJA      -> Vàlid: Lac Redon (2.245 m) (1.0 mm)
+20261124: PLUJA      -> Vàlid: Palafrugell (7.6 mm)
+20261125: PLUJA      -> Vàlid: Montserrat - Sant Dimes (10.6 mm)
+20261126: PLUJA      -> Vàlid: Lac Redon (2.245 m) (19.0 mm)
+20261127: ANTICICLÓ  -> Màxim: Camarasa (0.3 mm)
+20261128: ANTICICLÓ  -> Màxim: Oliola (0.3 mm)
+20261129: PLUJA      -> Vàlid: Sasseuva (2.226 m) (1.1 mm)
