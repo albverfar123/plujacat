@@ -1,0 +1,36 @@
+RESUM MENSUAL: 2026-11
+--------------------------------------------------
+20261101: ANTICICLÓ  -> Màxim: Ascó (0.3 mm)
+20261102: PLUJA      -> Tarragona - Complex Educatiu (30.7 mm)
+20261103: PLUJA      -> Torredembarra (112.2 mm)
+20261104: PLUJA      -> PN dels Ports (5.7 mm)
+20261105: PLUJA      -> Ulldecona - els Valentins (14.5 mm)
+20261106: PLUJA      -> Portbou - coll dels Belitres (1.4 mm)
+20261107: PLUJA      -> Roses (2.1 mm)
+20261108: ANTICICLÓ  -> Màxim: els Hostalets de Pierola (0.2 mm)
+20261109: PLUJA      -> Boí (2.537 m) (9.7 mm)
+20261110: PLUJA      -> Boí (2.537 m) (20.0 mm)
+20261111: PLUJA      -> Espot (2.519 m) (32.0 mm)
+20261112: PLUJA      -> Guixers - Valls (42.2 mm)
+20261113: PLUJA      -> Lac Redon (2.245 m) (6.6 mm)
+20261114: PLUJA      -> Ulldecona - els Valentins (45.9 mm)
+20261115: PLUJA      -> Montsec d'Ares (1.571 m) (1.6 mm)
+20261116: ANTICICLÓ  -> Màxim: Lac Redon (2.245 m) (0.3 mm)
+20261117: PLUJA      -> Lac Redon (2.245 m) (2.1 mm)
+20261118: PLUJA      -> Espot (2.519 m) (20.4 mm)
+20261119: PLUJA      -> Batea (9.1 mm)
+20261120: ANTICICLÓ  -> Màxim: Sant Joan de les Abadesses (0.1 mm)
+20261121: PLUJA      -> Espot (2.519 m) (6.8 mm)
+20261122: PLUJA      -> Certascan (2.398 m) (8.5 mm)
+20261123: PLUJA      -> Lac Redon (2.245 m) (1.0 mm)
+20261124: PLUJA      -> Palafrugell (7.6 mm)
+20261125: PLUJA      -> Montserrat - Sant Dimes (10.6 mm)
+20261126: PLUJA      -> Lac Redon (2.245 m) (19.0 mm)
+20261127: ANTICICLÓ  -> Màxim: Camarasa (0.3 mm)
+20261128: ANTICICLÓ  -> Màxim: Oliola (0.3 mm)
+20261129: PLUJA      -> Bonaigua (2.262 m) (2.1 mm)
+20261130: ANTICICLÓ  -> Màxim: Os de Balaguer - el Monestir d'Avellanes (0.2 mm)
+--------------------------------------------------
+Dies amb pluja sumats: 23
+Dies secs (no sumats): 7
+Dies amb pluja però sense radar: 0
