@@ -1,0 +1,9 @@
+RESUM SETMANAL: 2026-11-30 a 2026-12-06
+--------------------------------------------------
+20261130: ANTICICLÓ  -> Màxim: Os de Balaguer - el Monestir d'Avellanes (0.2 mm)
+20261201: ANTICICLÓ  -> Màxim: Seròs (0.3 mm)
+20261202: ANTICICLÓ  -> Màxim: Viladrau (0.3 mm)
+20261203: PLUJA      -> Vàlid: Raimat (4.8 mm)
+20261204: ANTICICLÓ  -> Màxim: Malniu (2.229 m) (0.8 mm)
+20261205: PLUJA      -> Vàlid: Alinyà (16.9 mm)
+20261206: PLUJA      -> Vàlid: el Port del Comte (2.288 m) (6.4 mm)
