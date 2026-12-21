@@ -1,0 +1,9 @@
+RESUM SETMANAL: 2026-12-14 a 2026-12-20
+--------------------------------------------------
+20261214: ANTICICLÓ  -> Màxim: Gimenells (0.4 mm)
+20261215: ANTICICLÓ  -> Màxim: el Canós (0.4 mm)
+20261216: ANTICICLÓ  -> Màxim: Batea (0.5 mm)
+20261217: PLUJA      -> Vàlid: Sant Llorenç Savall (38.1 mm)
+20261218: PLUJA      -> Vàlid: Margalef (5.5 mm)
+20261219: PLUJA      -> Vàlid: el Pont de Suert (21.5 mm)
+20261220: PLUJA      -> Vàlid: Lac Redon (2.245 m) (29.5 mm)
