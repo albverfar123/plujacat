@@ -2764,6 +2764,7 @@ data,xarxa,codi,nom,lat,lon,fila,col,pluja_estacio,radar_original_px,radar_taula
 2026-12-21,ACA,171899-003-ANA033,Embassament de Pasteral (Ter),41.98444,2.60141,130,236,0.0,0.03,0.35,0.96,1.03,local,DN,3.59,0
 2026-12-21,ACA,171910-001-ANA002,Serra de Daró (riu Daró),42.02501,3.07139,125,279,0.0,0.03,0.23,0.63,0.65,local,UD,0.87,1
 2026-12-21,ACA,250753-004-ANA011,Embassament de Sant Ponç (Cardener),41.96294,1.60561,133,146,0.0,0.0,0.0,0.0,0.06,local,CA,1.98,0
+2026-12-21,ACA,251116-004-ANA04,Guixers (Aigua de Valls),42.13594,1.67311,112,152,0.3,0.0,0.0,0.0,0.0,local,MV,0.01,1
 2026-12-21,ACA,251462-001-ANA04,Navès (Aigua d'Ora),42.00706,1.65242,128,150,0.1,0.0,0.05,0.14,0.08,local,MW,0.0,1
 2026-12-21,ACA,430363-001-ANA01,Cabra del Camp,41.37436,1.3284,204,120,0.0,0.0,0.02,0.05,0.04,local,DA,7.86,0
 2026-12-21,ACA,430430-001-ANA001,Embassament del Gaià (Gaià),41.19522,1.32789,225,120,0.0,0.01,0.09,0.03,0.07,local,VY,6.66,0
