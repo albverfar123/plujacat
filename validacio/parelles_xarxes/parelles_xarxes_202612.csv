@@ -3581,6 +3581,7 @@ data,xarxa,codi,nom,lat,lon,fila,col,pluja_estacio,radar_original_px,radar_taula
 2026-12-27,ACA,170221-002-ANA002,Bisbal d'Empordà (Daró),41.96459,3.03822,133,276,0.0,0.0,0.0,0.0,0.0,local,DF,1.46,0
 2026-12-27,ACA,170558-002-ANA024,Colomers (Ter),42.07686,2.99116,119,272,0.0,0.0,0.0,0.0,0.0,local,UB,6.38,0
 2026-12-27,ACA,170600-001-ANA022,Embassament de Darnius Boadella (Muga),42.34059,2.83323,87,257,0.0,0.0,0.0,0.0,0.0,local,J5,0.19,1
+2026-12-27,ACA,170656-005-ANA008,Esponellà (Fluvià),42.17758,2.79865,107,254,0.0,0.0,0.0,0.0,0.0,local,DJ,6.83,0
 2026-12-27,ACA,170792-003-ANA002,Girona (Onyar),41.97506,2.82455,131,257,0.0,0.0,0.0,0.0,0.0,local,XJ,1.76,0
 2026-12-27,ACA,171169-001-ANA006,Embassament de Susqueda (Ter),41.97908,2.52736,131,230,0.0,0.0,0.0,0.0,0.0,local,DN,8.81,0
 2026-12-27,ACA,171328-001-ANA002,Peralada (Llobregat d'Empordà),42.3053,3.00755,92,273,0.0,0.0,0.0,0.0,0.0,local,U1,4.34,0
