@@ -1,0 +1,9 @@
+RESUM SETMANAL: 2026-12-21 a 2026-12-27
+--------------------------------------------------
+20261221: PLUJA      -> Vàlid: Bonabé (1.691 m) (9.6 mm)
+20261222: PLUJA      -> Vàlid: Bonabé (1.691 m) (40.4 mm)
+20261223: ANTICICLÓ  -> Màxim: Certascan (2.398 m) (0.3 mm)
+20261224: ANTICICLÓ  -> Màxim: Girona (0.6 mm)
+20261225: ANTICICLÓ  -> Màxim: Vacarisses (0.5 mm)
+20261226: ANTICICLÓ  -> Màxim: Vacarisses (0.5 mm)
+20261227: PLUJA      -> Vàlid: Lac Redon (2.245 m) (7.7 mm)
