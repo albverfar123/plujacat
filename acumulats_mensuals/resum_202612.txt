@@ -1,0 +1,37 @@
+RESUM MENSUAL: 2026-12
+--------------------------------------------------
+20261201: ANTICICLÓ  -> Màxim: Seròs (0.3 mm)
+20261202: ANTICICLÓ  -> Màxim: Viladrau (0.3 mm)
+20261203: PLUJA      -> Raimat (4.8 mm)
+20261204: ANTICICLÓ  -> Màxim: Malniu (2.229 m) (0.8 mm)
+20261205: PLUJA      -> Alinyà (16.9 mm)
+20261206: PLUJA      -> el Port del Comte (2.288 m) (6.4 mm)
+20261207: ANTICICLÓ  -> Màxim: Gimenells (0.5 mm)
+20261208: ANTICICLÓ  -> Màxim: Cervera (0.7 mm)
+20261209: ANTICICLÓ  -> Màxim: Massoteres (0.4 mm)
+20261210: PLUJA      -> Lac Redon (2.245 m) (1.2 mm)
+20261211: PLUJA      -> Lac Redon (2.245 m) (24.2 mm)
+20261212: PLUJA      -> Sasseuva (2.226 m) (1.6 mm)
+20261213: PLUJA      -> Lac Redon (2.245 m) (1.1 mm)
+20261214: ANTICICLÓ  -> Màxim: Gimenells (0.4 mm)
+20261215: ANTICICLÓ  -> Màxim: el Canós (0.4 mm)
+20261216: ANTICICLÓ  -> Màxim: Batea (0.5 mm)
+20261217: PLUJA      -> Sant Llorenç Savall (38.1 mm)
+20261218: PLUJA      -> Margalef (5.5 mm)
+20261219: PLUJA      -> el Pont de Suert (21.5 mm)
+20261220: PLUJA      -> Lac Redon (2.245 m) (29.8 mm)
+20261221: PLUJA      -> Bonabé (1.691 m) (9.6 mm)
+20261222: PLUJA      -> Bonabé (1.691 m) (40.4 mm)
+20261223: ANTICICLÓ  -> Màxim: Certascan (2.398 m) (0.6 mm)
+20261224: ANTICICLÓ  -> Màxim: la Granadella (0.2 mm)
+20261225: ANTICICLÓ  -> Màxim: Torres de Segre (0.4 mm)
+20261226: ANTICICLÓ  -> Màxim: Torres de Segre (0.5 mm)
+20261227: PLUJA      -> Lac Redon (2.245 m) (8.8 mm)
+20261228: ANTICICLÓ  -> Màxim: PN dels Ports (0.5 mm)
+20261229: ANTICICLÓ  -> Màxim: Pinós (0.3 mm)
+20261230: ANTICICLÓ  -> Màxim: Gimenells (0.4 mm)
+20261231: PLUJA      -> Lac Redon (2.245 m) (11.4 mm)
+--------------------------------------------------
+Dies amb pluja sumats: 15
+Dies secs (no sumats): 16
+Dies amb pluja però sense radar: 0
